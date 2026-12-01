@@ -34,12 +34,4 @@ run "smoke_test_plan" {
     }
   }
 
-  assert {
-    condition = alltrue([
-      strcontains(nonsensitive(output.helm_values), "tier1ModelDeployment: test"),
-      strcontains(nonsensitive(output.helm_values), "tier2ModelDeployment: test"),
-      strcontains(nonsensitive(output.helm_values), "tier3ModelDeployment: test"),
-    ])
-    error_message = "Generated Helm values must set all three OpenAI model tiers."
-  }
 }

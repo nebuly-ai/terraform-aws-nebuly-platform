@@ -2,7 +2,7 @@
 
 ## v.0.15.8
 
-- Populate all three OpenAI model tier values in the generated Helm values.
+- Configure OpenAI deployment names for each model tier, retaining the shared deployment name as a fallback.
 
 ## v0.15.7
 
