@@ -7,3 +7,4 @@ backend.tfvars
 tests/dev-provisioning/*.yaml
 tests/dev-provisioning/*.json
 tests/dev-provisioning/*.test
+**/.DS_Store
