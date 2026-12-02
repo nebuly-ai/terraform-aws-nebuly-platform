@@ -678,8 +678,10 @@ locals {
       image_pull_secret_name = var.k8s_image_pull_secret_name
       aws_region             = var.region
 
-      openai_endpoint         = var.openai_endpoint
-      openai_gpt4o_deployment = var.openai_gpt4_deployment_name
+      openai_endpoint               = var.openai_endpoint
+      openai_tier1_model_deployment = var.openai_tier1_model_deployment_name
+      openai_tier2_model_deployment = var.openai_tier2_model_deployment_name
+      openai_tier3_model_deployment = var.openai_tier3_model_deployment_name
 
       secret_provider_class_name        = local.secret_provider_class_name
       secret_provider_class_secret_name = local.secret_provider_class_secret_name

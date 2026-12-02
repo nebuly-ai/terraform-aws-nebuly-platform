@@ -325,7 +325,9 @@ frontend:
 
 openAi:
   enabled: true
-  gpt4oDeployment: ${openai_gpt4o_deployment}
+  tier1ModelDeployment: ${openai_tier1_model_deployment}
+  tier2ModelDeployment: ${openai_tier2_model_deployment}
+  tier3ModelDeployment: ${openai_tier3_model_deployment}
   endpoint: ${openai_endpoint}
 
   existingSecret:

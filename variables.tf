@@ -61,10 +61,21 @@ variable "openai_endpoint" {
   description = "The endpoint of the OpenAI API."
   type        = string
 }
-variable "openai_gpt4_deployment_name" {
-  description = "The name of the deployment to use for the GPT-4 model."
+
+variable "openai_tier1_model_deployment_name" {
+  description = "The name of the deployment to use for tier 1 model workloads."
   type        = string
-  default     = "gpt-4"
+  default     = "gpt-5.6-sol"
+}
+variable "openai_tier2_model_deployment_name" {
+  description = "The name of the deployment to use for tier 2 model workloads."
+  type        = string
+  default     = "gpt-5.6-terra"
+}
+variable "openai_tier3_model_deployment_name" {
+  description = "The name of the deployment to use for tier 3 model workloads."
+  type        = string
+  default     = "gpt-5.6-luna"
 }
 variable "nebuly_credentials" {
   type = object({
