@@ -339,10 +339,6 @@ loki:
     persistence:
       storageClass: gp3-csi
 
-  minio:
-    persistence:
-      storageClass: gp3-csi
-
 mcpServer:
   enabled: true
   apiEndpoint: "https://${platform_domain}/mcp"
