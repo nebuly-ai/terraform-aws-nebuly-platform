@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.15.9
+
+- Remove the Loki `minio` values, required by nebuly-platform chart v1.114.0 and later: its Loki chart no longer bundles MinIO and rejects the `minio` key. Loki keeps logs on its `gp3-csi` volume.
+
 ## v.0.15.8
 
 - Configure OpenAI deployment names for each model tier, retaining the shared deployment name as a fallback.
